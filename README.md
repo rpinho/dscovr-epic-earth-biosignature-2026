@@ -1,5 +1,7 @@
 # Blind Single-Pixel Exoplanet Biosignature Detection on 2016 NASA DSCOVR EPIC Earth Observations
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25165576.svg)](https://doi.org/10.5281/zenodo.25165576)
+
 A blind, pre-registered, three-model single-pixel exoplanet biosignature benchmark applied to **144 real NASA DSCOVR EPIC 2016 L1B+L2 granules** (`777,178` sunlit-Earth pixels across all 12 months of 2016), real **DSCOVR EPIC Jupiter L1B HDF5** (`Zenodo 15288683`) and **Lunar** (`Geogdzhayev & Marshak 2018`) abiotic negative controls, and **4,500 pre-unblinding null and injection trials**.
 
 Using only disk-integrated 6-band photometry (`443, 551, 680, 688, 764, 780 nm`) calibrated with official **NASA ASDC V03** radiometric factors, the frozen pipeline blindly classifies Earth as **`BIOSIGNATURE_STRONG`** (`lnBF_total = +337.65`) while 100% rejecting Jupiter and Lunar abiotic controls, and establishes **Habitable Worlds Observatory (HWO)** single-pixel SNR detection thresholds.
@@ -106,6 +108,16 @@ PYTHONPATH=src python3 -m epic_biosig.nulls
 # 3. Reproduce the unblinded 2016 Earth analysis & HWO SNR degradation curve
 PYTHONPATH=src python3 -m epic_biosig.unblind
 ```
+
+---
+
+## Citation
+
+If you use this code, protocol, or analysis, please cite:
+
+- Pinho, R. (2026). *Blind Single-Pixel Exoplanet Biosignature Detection on 2016 NASA DSCOVR EPIC Earth Observations with Jupiter & Lunar Abiotic Controls and HWO SNR Benchmarks* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25165576 (Concept DOI: https://doi.org/10.5281/zenodo.25165575)
+
+See [`CITATION.cff`](CITATION.cff) for machine-readable citation metadata.
 
 ---
 
