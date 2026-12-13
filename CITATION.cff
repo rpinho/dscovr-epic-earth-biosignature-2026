@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+title: "Blind Single-Pixel Exoplanet Biosignature Detection on 2016 NASA DSCOVR EPIC Earth Observations with Jupiter & Lunar Abiotic Controls and HWO SNR Benchmarks"
+message: "If you use this code, protocol, or analysis, please cite it as below."
+type: software
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+repository-code: "https://github.com/rpinho/dscovr-epic-earth-biosignature-2026"
+version: "1.0.0"
+license: CC-BY-4.0
+date-released: "2026-12-13"
+abstract: >-
+  A blind, pre-registered, three-model single-pixel exoplanet biosignature
+  benchmark applied to 144 real NASA DSCOVR EPIC 2016 L1B+L2 granules
+  (777,178 sunlit-Earth pixels across 12 months), real DSCOVR EPIC Jupiter
+  L1B HDF5 (Zenodo 15288683) and Lunar (Geogdzhayev & Marshak 2018) abiotic
+  negative controls, and 4,500 pre-unblinding null and injection trials.
+  Using only disk-integrated 6-band photometry (443, 551, 680, 688, 764,
+  780 nm) calibrated with official NASA ASDC V03 factors, the frozen
+  pipeline blindly classifies Earth as BIOSIGNATURE_STRONG
+  (lnBF_total = +337.65) while 100% rejecting abiotic Jupiter and Lunar
+  controls. Model A (hyperbolic 1/R_551 cloud-regressed NDVI_disk) recovers
+  Earth's boreal summer seasonal red-edge cycle (A_1yr = 0.0240, peak July 8
+  DOY = 189.2, p_F = 2.67e-4, p_perm = 0.0005), decomposing into ~46%
+  intrinsic photosynthetic green-up and ~54% obliquity-driven Northern
+  Hemisphere continent exposure. Model B (cloud-marginalized O2-A 764/780 nm
+  and O2-B 688/680 nm) recovers D_O2A = 0.600 (Z_sys = 14.0) and
+  D_O2B = 0.348 (Z_sys = 8.2), co-varying along cloud optical paths at
+  r_AB = 0.938 (p = 2.15e-67). Habitable Worlds Observatory (HWO)
+  single-pixel SNR degradation benchmarks reach 100% O2 physical-gate
+  recovery at SNR >= 15/epoch and 98.5% joint seasonal red-edge + O2
+  BIOSIGNATURE_STRONG recovery at SNR = 50/epoch (100% at SNR = 100/epoch).
+  Audited to VERDICT: ACCEPT in Round 1 by an independent blind CLEAN_ROOM
+  referee. Directed by Ricardo Pinho; pipeline implementation, statistical
+  analysis, and independent blind CLEAN_ROOM refereeing were performed with
+  AI assistance; all numbers are reproduced from public NASA DSCOVR EPIC
+  data and locked by 6 automated pytest regression tests. Not externally
+  peer-reviewed.
+keywords:
+  - exoplanets
+  - biosignatures
+  - DSCOVR EPIC
+  - vegetation red edge
+  - oxygen A-band
+  - Habitable Worlds Observatory
+  - Earth as an exoplanet
+  - open science

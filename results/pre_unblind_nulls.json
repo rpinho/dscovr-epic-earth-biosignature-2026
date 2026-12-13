@@ -1,0 +1,70 @@
+{
+  "seed": 20261213,
+  "n_obs_per_trial": 360,
+  "total_trials": 4500,
+  "abiotic_lunar_null": {
+    "n_trials": 1000,
+    "model_a_p_lt_0p01_rate": 0.007,
+    "model_a_p_lt_0p001_rate": 0.001,
+    "model_a_amp_median": 0.0005647468002035075,
+    "model_a_peak_doy_median": 175.21510784326415,
+    "model_b_o2_pass_rate": 0.0,
+    "model_c_lbf_median": -39.636371792584015,
+    "model_c_lbf_p05": -47.66554376665134,
+    "model_c_lbf_p95": -31.67007842302474,
+    "model_c_strong_rate": 0.0,
+    "model_c_rejected_rate": 1.0
+  },
+  "cloud_confounded_abiotic_null": {
+    "n_trials": 1000,
+    "model_a_p_lt_0p01_rate": 0.008,
+    "model_a_p_lt_0p001_rate": 0.001,
+    "model_a_amp_median": 0.0006737451174482223,
+    "model_a_peak_doy_median": 191.7634291417645,
+    "model_b_o2_pass_rate": 0.0,
+    "model_c_lbf_median": -39.65513972202157,
+    "model_c_lbf_p05": -48.30946337753857,
+    "model_c_lbf_p95": -30.833428916707415,
+    "model_c_strong_rate": 0.0,
+    "model_c_rejected_rate": 1.0
+  },
+  "abiotic_o2_no_season_null": {
+    "n_trials": 1000,
+    "model_a_p_lt_0p01_rate": 0.012,
+    "model_a_p_lt_0p001_rate": 0.002,
+    "model_a_amp_median": 0.0005273175596106667,
+    "model_a_peak_doy_median": 183.32272436104347,
+    "model_b_o2_pass_rate": 1.0,
+    "model_c_lbf_median": 373.38428478699154,
+    "model_c_lbf_p05": 332.1197022741877,
+    "model_c_lbf_p95": 419.7914441092488,
+    "model_c_strong_rate": 0.012,
+    "model_c_rejected_rate": 0.0
+  },
+  "planted_rededge_only_injection": {
+    "n_trials": 500,
+    "model_a_p_lt_0p01_rate": 1.0,
+    "model_a_p_lt_0p001_rate": 1.0,
+    "model_a_amp_median": 0.019980764342877655,
+    "model_a_peak_doy_median": 199.77561880691923,
+    "model_b_o2_pass_rate": 0.0,
+    "model_c_lbf_median": 292.79253144149624,
+    "model_c_lbf_p05": 268.0415934667232,
+    "model_c_lbf_p95": 319.974451127115,
+    "model_c_strong_rate": 0.0,
+    "model_c_rejected_rate": 0.0
+  },
+  "planted_full_earth_biosig_injection": {
+    "n_trials": 1000,
+    "model_a_p_lt_0p01_rate": 1.0,
+    "model_a_p_lt_0p001_rate": 1.0,
+    "model_a_amp_median": 0.02001081217361939,
+    "model_a_peak_doy_median": 199.96907488275176,
+    "model_b_o2_pass_rate": 1.0,
+    "model_c_lbf_median": 707.6502899018265,
+    "model_c_lbf_p05": 655.7708707792523,
+    "model_c_lbf_p95": 759.2094929049198,
+    "model_c_strong_rate": 1.0,
+    "model_c_rejected_rate": 0.0
+  }
+}

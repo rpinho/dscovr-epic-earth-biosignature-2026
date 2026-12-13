@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=58.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dscovr-epic-earth-biosignature"
+version = "1.0.0"
+description = "Blind single-pixel exoplanet biosignature detection (seasonal vegetation red-edge + O2-A/O2-B) on 2016 NASA DSCOVR EPIC sunlit-Earth observations with Jupiter & Lunar abiotic controls and HWO SNR benchmarks"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pytest>=7.4",
+]
+
+[project.optional-dependencies]
+ingest = ["h5py>=3.10"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
